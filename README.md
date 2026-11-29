@@ -12,7 +12,7 @@ design, and the workflows needed for the CSWA and CSWP exams.
 
 ## Projects
 
-Current practice files include:
+Current practice files in the /CSWA directory include:
 
 - Sketch Practice #1
 - Sketch Practice #2
@@ -24,7 +24,7 @@ SOLIDWORKS.
 
 ## Getting Started
 
-1. Install SOLIDWORKS.
+1. Install SOLIDWORKS (in any way/form you see fit).
 2. Clone or download this repository.
 3. Open a `.SLDPRT` file in SOLIDWORKS to inspect or continue the exercise.
 
@@ -32,8 +32,8 @@ SOLIDWORKS.
 
 ```text
 .
-├── cswa/                  # CSWA-focused practice files
-├── Sketch_Practice_*.SLDPRT
+├── CSWA/                  # CSWA-focused practice files
+├── CSWP/
 ├── LICENSE
 └── README.md
 ```
